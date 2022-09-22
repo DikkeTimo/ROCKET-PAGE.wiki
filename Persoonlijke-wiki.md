@@ -44,3 +44,14 @@ Door de workshop over responsive design, heb ik geleerd hoe de site op andere de
 
 <img width="20%" alt="Responsive Design" src="https://user-images.githubusercontent.com/62908209/191706542-965ecdcc-2da1-4404-886e-64bd8cdda59c.png">
 
+
+***
+## Slot
+
+Het was een zeer leerzaam project voor mij, het samenwerken, bespreken en het uitwerken van ideeën was super leuk. Ik heb veel geleerd van mijn mede studenten, we gingen allemaal met respect met elkaar om en dan was heel fijn. 
+
+Ik heb alleen niet zoveel gedaan in het coderen, vind ik eigenlijk wel jammer en in het volgende groep's project wil ik veel meer doen. Het is niet zo dat ik niks geleerd heb, door te vragen en door mee te kijken wordt je kennis ook meer. 
+
+Het eind resultaat is echt mooi en ik denk dat we trots mogen zijn. 
+
+
