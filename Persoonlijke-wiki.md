@@ -1,11 +1,11 @@
-
+## intro
 
 Het team waar ik in zit heeft al best veel voorkennis, daardoor was het voor mij lastig om soms alles begrijpen wat zij voor ogen hadden. Ik heb uiteraard veel nieuwe dingen geleerd van anderen en door zelf te coderen.
 
 
 ***
 
-## Bouwen
+## Geleerd
 
 Ik heb geleerd hoe je flexbox kan toepassen, heel handig vooral met kaartjes. Door display: flex; toe te voegen kan je met flexbox werken.
 
