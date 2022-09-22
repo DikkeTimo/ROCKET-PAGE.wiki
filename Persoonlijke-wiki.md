@@ -1,6 +1,16 @@
-## intro
+## Intro
 
 Het team waar ik in zit heeft al best veel voorkennis, daardoor was het voor mij lastig om soms alles begrijpen wat zij voor ogen hadden. Ik heb uiteraard veel nieuwe dingen geleerd van anderen en door zelf te coderen.
+
+
+***
+
+## Wat heb ik gedaan
+
+Tijdens het project het ik niet super veel gecodeerd, dit kwam omdat ik weinig kennis heb van css en js.
+Wel heb ik er voor gezorgd dat er een aparte css file kwam voor de visitekaartjes, met een link naar github en ik heb het logo linksboven gepositioneerd. Verder heel veel meegekeken naar Tolga, Milan en Thomas.
+
+
 
 
 ***
