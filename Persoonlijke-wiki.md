@@ -24,6 +24,7 @@ Ik heb geleerd hoe je flexbox kan toepassen, heel handig vooral met kaartjes. Do
 
 Ik vind het lastig om te kiezen wat ik nodig heb voor bijvoorbeeld de breedte en hoogte, ik gebruikte altijd pixels maar voor de accessibility wordt het afgeraden. 
 Ik gebruik dan nu vaak een hulp middeltje die ik op youtube heb gevonden:
+[Youtube Link](https://www.youtube.com/watch?v=N5wpD9Ov_To&t=236s&ab_channel=KevinPowell)
 
 
 <img width="303" alt="sizecss" src="https://user-images.githubusercontent.com/62908209/191694139-203eee05-743e-4d35-ba50-c3f46b540c9d.png">
