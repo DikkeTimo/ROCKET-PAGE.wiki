@@ -9,4 +9,4 @@
 
 * :gem: [Integreren](https://github.com/DikkeTimo/ROCKET-PAGE/wiki/integreren)
 
-* :books: [Persoonlijke wiki](https://github.com/DikkeTimo/ROCKET-PAGE/wiki/Persoonlijke wiki)
+* :books: [Persoonlijke wiki](https://github.com/DikkeTimo/ROCKET-PAGE/wiki/Persoonlijke-wiki)
