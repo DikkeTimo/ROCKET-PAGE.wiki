@@ -1,5 +1,12 @@
 ## Persoonlijk
 
+Het team waar ik in zit heeft al best veel voorkennis, daardoor was het voor mij lastig om soms alles begrijpen wat zij voor ogen hadden. Ik heb uiteraard veel nieuwe dingen geleerd van anderen en door zelf te coderen.
+
+
+***
+
+## Bouwen
+
 Ik heb geleerd hoe je flexbox kan toepassen, heel handig vooral met kaartjes. Door display: flex; toe te voegen kan je met flexbox werken.
 
 <img width="399" alt="flexbox screen" src="https://user-images.githubusercontent.com/62908209/191690962-a57a18a4-4683-4572-b178-cfcf36250c94.png">
