@@ -1,6 +1,6 @@
 ## Intro
 
-Het team waar ik in zit heeft al best veel voorkennis, daardoor was het voor mij lastig om soms alles begrijpen wat zij voor ogen hadden. Ik heb uiteraard veel nieuwe dingen geleerd van anderen en door zelf te coderen.
+Het team waar ik in zit heeft al best veel voorkennis, daardoor was het voor mij lastig om soms alles begrijpen wat zij voor ogen hadden. Ik heb uiteraard veel nieuwe dingen geleerd van anderen en door zelf een beetje te coderen.
 
 
 ***
