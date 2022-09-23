@@ -52,6 +52,8 @@ https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse
 
 ## Deeltaak Responsive design
 
+Doormiddel van media queries konden we redelijk simpel de website responsive maken. De workshop heeft goed geholpen om het beter te begrijpen.  Door width en height aan te passen op verschillende elementen is het nu werkend op telefoon.
+
 https://github.com/Tolga1999/ROCKET-PAGE/wiki/Ontwerpen
 
 
