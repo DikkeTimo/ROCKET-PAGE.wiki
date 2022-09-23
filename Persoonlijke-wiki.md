@@ -50,7 +50,7 @@ Door de workshop over responsive design, heb ik geleerd hoe de site op andere de
 ## Deeltaak TeamCanvas
 https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse
 
-## Deeltaak 
+## Deeltaak Responsive design
 
 https://github.com/Tolga1999/ROCKET-PAGE/wiki/Ontwerpen
 
