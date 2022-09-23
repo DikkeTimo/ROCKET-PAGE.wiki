@@ -46,6 +46,19 @@ Door de workshop over responsive design, heb ik geleerd hoe de site op andere de
 
 
 ***
+
+## Deeltaak TeamCanvas
+https://github.com/Tolga1999/ROCKET-PAGE/wiki/Analyse
+
+## Deeltaak 
+
+https://github.com/Tolga1999/ROCKET-PAGE/wiki/Ontwerpen
+
+
+
+
+
+***
 ## Slot
 
 Het was een zeer leerzaam project voor mij, het samenwerken, bespreken en het uitwerken van ideeën was super leuk. Ik heb veel geleerd van mijn mede studenten, we gingen allemaal met respect met elkaar om en dan was heel fijn. 
